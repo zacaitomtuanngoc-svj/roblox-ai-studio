@@ -55,3 +55,6 @@ Consulter docs/TOOLS.md et transmettre les consignes utiles aux agents.
 
 ## Coordination des agents
 Consulter docs/COORDINATION.md avant toute delegation.
+
+## Sauvegardes
+Consulter docs/CHECKPOINTS.md avant toute modification importante.

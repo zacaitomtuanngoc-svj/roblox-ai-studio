@@ -101,6 +101,25 @@ rojo["name"] = name
     json.dumps(rojo, indent=2) + "\n"
 )
 
+
+# Integration finale des outils du studio
+(target / "scripts").mkdir(exist_ok=True)
+
+for file in ["CHECKPOINTS.md", "TOKEN_OPTIMIZATION.md"]:
+    shutil.copy2(root / "docs" / file, target / "docs" / file)
+
+for file in ["auto-test.sh", "project-guard.py"]:
+    shutil.copy2(root / "scripts" / file, target / "scripts" / file)
+
+with (target / ".gitignore").open("a") as f:
+    f.write("\nbuild/\n")
+
+with (target / "CLAUDE.md").open("a") as f:
+    f.write("\n## Verification du projet\n")
+    f.write("Executer bash scripts/auto-test.sh avant validation.\n")
+    f.write("Verifier project.json avant toute intervention.\n")
+    f.write("Documenter les tests reels dans memory/TESTS.md.\n")
+
 subprocess.run(["git", "init"], cwd=target, check=True)
 
 print("Nouveau projet cree :", target)

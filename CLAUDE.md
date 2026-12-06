@@ -52,3 +52,6 @@ Produire des jeux fiables, optimisés, attractifs et maintenables.
 
 ## Integration des outils
 Consulter docs/TOOLS.md et transmettre les consignes utiles aux agents.
+
+## Coordination des agents
+Consulter docs/COORDINATION.md avant toute delegation.

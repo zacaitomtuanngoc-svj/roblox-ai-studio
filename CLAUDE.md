@@ -58,3 +58,6 @@ Consulter docs/COORDINATION.md avant toute delegation.
 
 ## Sauvegardes
 Consulter docs/CHECKPOINTS.md avant toute modification importante.
+
+## Optimisation des tokens
+Consulter docs/TOKEN_OPTIMIZATION.md.
